@@ -25,5 +25,3 @@
 - Right Mouse: secondary attack
 - Escape: exit the game
 
-You can test the game at: [BlackSpots](http://gregorytoddedwards.github.io/BlackSpots/index.html)
-
