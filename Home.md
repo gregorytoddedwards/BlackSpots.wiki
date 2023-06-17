@@ -22,8 +22,8 @@
 * Controls:
 - WASD: movement
 - Left Mouse: primary attack
-- Right Mouse: secondary attack (currently only works on linux build)
-- Escape: exit the game (currently only works on linux build)
+- Shift & Left Mouse: secondary attack
+- Escape: exit the game
 
 You can test the game at: [BlackSpots](http://gregorytoddedwards.github.io/BlackSpots/index.html)
 
