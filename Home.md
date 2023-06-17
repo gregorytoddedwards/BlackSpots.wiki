@@ -22,7 +22,7 @@
 * Controls:
 - WASD: movement
 - Left Mouse: primary attack
-- Shift & Left Mouse: secondary attack
+- Right Mouse: secondary attack
 - Escape: exit the game
 
 You can test the game at: [BlackSpots](http://gregorytoddedwards.github.io/BlackSpots/index.html)
